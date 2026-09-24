@@ -1,4 +1,4 @@
-# Mobile Development - Voornaam Naam - 2627
+# Mobile Development - Mouad Jeaali - 2627
 
 * Jaar : 2026-2027
 * Naam : Mouad Jeaali
