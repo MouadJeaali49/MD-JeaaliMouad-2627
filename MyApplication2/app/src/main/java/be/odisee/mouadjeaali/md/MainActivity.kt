@@ -15,7 +15,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import be.odisee.mouadjeaali.md.ui.theme.MyApplicationTheme
 import androidx.compose.material3.Surface
 import androidx.compose.ui.unit.dp
-import androidx.compose.foundation.layout.padding
+
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -25,7 +25,7 @@ class MainActivity : ComponentActivity() {
             MyApplicationTheme {
                 Scaffold( modifier = Modifier.fillMaxSize() ) { innerPadding ->
                     Greeting(
-                        name = "Android",
+                        name = "Mouad",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
