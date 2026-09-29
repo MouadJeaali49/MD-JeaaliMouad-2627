@@ -18,6 +18,8 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import be.odisee.mouadjeaali.composearticle.ui.theme.ComposeArticleTheme
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.ui.Alignment
 
 
 class MainActivity : ComponentActivity() {
